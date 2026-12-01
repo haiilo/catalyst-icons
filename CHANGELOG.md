@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+### [2.38.1](https://github.com/haiilo/catalyst-icons/compare/v2.38.0...v2.38.1) (2026-12-01)
+
+
+### Features
+
+* added new icon 16-eye-strikethrough-outlined in size 16 ([7b02529](https://github.com/haiilo/catalyst-icons/commit/7b02529f3ab7a0d9e5c630aec9612b889b66886c))
+
 ## [2.38.0](https://github.com/haiilo/catalyst-icons/compare/v2.37.1...v2.38.0) (2026-11-23)
 
 
