@@ -342,6 +342,13 @@ export const ci16ExternalLink: {
   name: '16-external-link',
   data: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M4 2.75c-.69 0-1.25.56-1.25 1.25v8c0 .69.56 1.25 1.25 1.25h8c.69 0 1.25-.56 1.25-1.25v-1a.75.75 0 0 1 1.5 0v1A2.75 2.75 0 0 1 12 14.75H4A2.75 2.75 0 0 1 1.25 12V4A2.75 2.75 0 0 1 4 1.25h1a.75.75 0 0 1 0 1.5z"/><path d="M8.25 2A.75.75 0 0 1 9 1.25h4c.966 0 1.75.784 1.75 1.75v4a.75.75 0 0 1-1.5 0V3.81L8.53 8.53a.75.75 0 0 1-1.06-1.06l4.72-4.72H9A.75.75 0 0 1 8.25 2"/></svg>`,
 };
+export const ci16EyeStrikethroughOutlined: {
+  name: '16-eye-strikethrough-outlined';
+  data: string;
+} = {
+  name: '16-eye-strikethrough-outlined',
+  data: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 16 16"><path fill="#000" d="m14.53 13.47-1.06 1.06-12-12 1.06-1.06zM3.71 6.186A10.8 10.8 0 0 0 2.283 8C3.78 10.353 5.695 11.75 8 11.75q.593-.002 1.152-.123l1.212 1.212A6.9 6.9 0 0 1 8 13.25c-3.173 0-5.577-2.051-7.245-4.867L.528 8l.227-.383c.55-.93 1.182-1.776 1.894-2.493zM8 2.75c3.172 0 5.577 2.05 7.246 4.867l.226.383-.226.383a12.7 12.7 0 0 1-1.897 2.492l-1.062-1.062A10.8 10.8 0 0 0 13.717 8C12.22 5.647 10.304 4.25 8 4.25q-.593.001-1.154.122L5.634 3.16A6.9 6.9 0 0 1 8 2.75"/><path fill="#000" d="M8.261 10.736a2.75 2.75 0 0 1-2.999-2.999zM8 5.25a2.75 2.75 0 0 1 2.736 3.012l-3-3q.13-.012.264-.012"/></svg>`,
+};
 export const ci16FlagFilled: {
   name: '16-flag-filled';
   data: string;
@@ -4746,6 +4753,7 @@ export type coyoIcon =
   | '16-editor-settings'
   | '16-editor-ul'
   | '16-external-link'
+  | '16-eye-strikethrough-outlined'
   | '16-flag-filled'
   | '16-flag'
   | '16-flash-circle-outlined'
@@ -5424,6 +5432,7 @@ export const ciAll = [
   ci16EditorSettings,
   ci16EditorUl,
   ci16ExternalLink,
+  ci16EyeStrikethroughOutlined,
   ci16FlagFilled,
   ci16Flag,
   ci16FlashCircleOutlined,
